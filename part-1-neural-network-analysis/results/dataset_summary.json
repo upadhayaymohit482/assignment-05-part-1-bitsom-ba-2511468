@@ -1,0 +1,48 @@
+{
+  "shape": [
+    2000,
+    17
+  ],
+  "missing": {
+    "customer_id": 0,
+    "region": 0,
+    "plan_type": 0,
+    "contract_type": 0,
+    "payment_method": 0,
+    "tenure_months": 0,
+    "monthly_charges_inr": 0,
+    "avg_login_days_per_month": 0,
+    "support_tickets_last_90_days": 0,
+    "payment_delay_days": 0,
+    "data_usage_gb": 0,
+    "satisfaction_score": 0,
+    "last_complaint_days_ago": 0,
+    "discount_percent": 0,
+    "autopay_enabled": 0,
+    "referral_count": 0,
+    "churn": 0
+  },
+  "target_dist": {
+    "0": 1969,
+    "1": 31
+  },
+  "cat_cols": [
+    "region",
+    "plan_type",
+    "contract_type",
+    "payment_method"
+  ],
+  "num_cols": [
+    "tenure_months",
+    "monthly_charges_inr",
+    "avg_login_days_per_month",
+    "support_tickets_last_90_days",
+    "payment_delay_days",
+    "data_usage_gb",
+    "satisfaction_score",
+    "last_complaint_days_ago",
+    "discount_percent",
+    "autopay_enabled",
+    "referral_count"
+  ]
+}
